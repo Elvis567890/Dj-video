@@ -2,6 +2,8 @@ package com.ultimate.dj.audio
 import android.content.Context
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.media3.common.C
@@ -49,15 +51,15 @@ class DeckPlayer(val index: Int, context: Context) {
     var scratching by mutableStateOf(false); private set
     var scratchRate by mutableFloatStateOf(1f); private set
     var scratchVelocity by mutableFloatStateOf(0f); private set
-    var bpm: Float = 128f; private set
-    var musicalKey: String = ""; private set
-    var camelot: String = ""; private set
-    var loadedName: String = ""; private set
-    var waveform: FloatArray = FloatArray(400); private set
-    val cuePoints = LongArray(8) { -1L }
+    var bpm by mutableFloatStateOf(128f); private set
+    var musicalKey by mutableStateOf(""); private set
+    var camelot by mutableStateOf(""); private set
+    var loadedName by mutableStateOf(""); private set
+    var waveform by mutableStateOf(FloatArray(400)); private set
+    val cuePoints = mutableStateListOf(-1L, -1L, -1L, -1L, -1L, -1L, -1L, -1L)
     var loopActive by mutableStateOf(false); private set
     var loopRollActive by mutableStateOf(false); private set
-    var loopBeats = 4; private set
+    var loopBeats by mutableIntStateOf(4); private set
     var loopStartMs = 0L; private set
     var loopEndMs = 0L; private set
     var slipMode by mutableStateOf(false); private set
@@ -205,6 +207,7 @@ class DeckPlayer(val index: Int, context: Context) {
         } catch (_: Throwable) {}
     }
     fun setCue(slot: Int) { if (slot in 0..7) cuePoints[slot] = positionMs() }
+    fun clearCue(slot: Int) { if (slot in 0..7) cuePoints[slot] = -1L }
     fun jumpToCue(slot: Int) {
         if (slot !in 0..7) return
         val t = cuePoints[slot]; if (t >= 0) try { player.seekTo(t) } catch (_: Throwable) {}

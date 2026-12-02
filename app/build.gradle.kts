@@ -9,8 +9,8 @@ android {
         applicationId = "com.ultimate.dj"
         minSdk = 24
         targetSdk = 34
-        versionCode = 100
-        versionName = "10.0.0"
+        versionCode = 101
+        versionName = "10.1.0"
     }
     buildTypes { release { isMinifyEnabled = false } }
     compileOptions {
