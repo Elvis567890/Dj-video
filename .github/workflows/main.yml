@@ -92,11 +92,11 @@ jobs:
               namespace = "com.ultimate.dj"
               compileSdk = 34
               defaultConfig {
-                  applicationId = "com.ultimate.dj"
+                  applicationId = "com.ultimate.dj.studio"
                   minSdk = 24
                   targetSdk = 34
-                  versionCode = 101
-                  versionName = "10.1.0"
+                  versionCode = 102
+                  versionName = "10.2.0"
               }
               buildTypes { release { isMinifyEnabled = false } }
               compileOptions {
@@ -3188,5 +3188,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "ULTIMATE v10.1: fix AudioEngine setter clash, reactive store, video mix & mobile pad banks"
+          git diff --cached --quiet || git commit -m "ULTIMATE v10.2: unique applicationId com.ultimate.dj.studio for clean install"
           git push || echo "push failed"
