@@ -1351,13 +1351,13 @@ jobs:
               var stemBassMuted by mutableStateOf(false); private set
               var stemOtherMuted by mutableStateOf(false); private set
               val history = mutableListOf<String>()
-              init { setCrossfader(0.5f); setMasterVolume(1.0f) }
+              init { updateCrossfader(0.5f); updateMasterVolume(1.0f) }
               fun swapToA(deckId: Int) { if (deckId in decks.indices && deckId != activeDeckB) { activeDeckA = deckId; applyCrossfader() } }
               fun swapToB(deckId: Int) { if (deckId in decks.indices && deckId != activeDeckA) { activeDeckB = deckId; applyCrossfader() } }
               fun deckA(): DeckPlayer = decks[activeDeckA]
               fun deckB(): DeckPlayer = decks[activeDeckB]
-              fun setCrossfader(v: Float) { crossfader = v.coerceIn(0f, 1f); applyCrossfader() }
-              fun setCrossfaderMode(m: CrossfaderMode) { crossfaderMode = m; applyCrossfader() }
+              fun updateCrossfader(v: Float) { crossfader = v.coerceIn(0f, 1f); applyCrossfader() }
+              fun updateCrossfaderMode(m: CrossfaderMode) { crossfaderMode = m; applyCrossfader() }
               private fun applyCrossfader() {
                   val left: Float
                   val right: Float
@@ -1376,7 +1376,7 @@ jobs:
                   decks[activeDeckA].setVolume(left * masterVolume)
                   decks[activeDeckB].setVolume(right * masterVolume)
               }
-              fun setMasterVolume(v: Float) { masterVolume = v.coerceIn(0f, 1f); applyCrossfader() }
+              fun updateMasterVolume(v: Float) { masterVolume = v.coerceIn(0f, 1f); applyCrossfader() }
               fun setEcho(on: Boolean) { echoEnabled = on; decks.forEach { it.echo.enabled = on } }
               fun setEchoWetOnly(wet: Boolean) { decks.forEach { it.echo.wetOnly = wet } }
               fun setFilter(on: Boolean) { filterEnabled = on; decks.forEach { it.filter.enabled = on } }
@@ -2699,7 +2699,7 @@ jobs:
                                   value = audioCrossfader.value,
                                   onValueChange = { v: Float ->
                                       audioCrossfader.value = v
-                                      engine.setCrossfader(v)
+                                      engine.updateCrossfader(v)
                                       if (videoLinkAudio.value) videoCrossfader.value = v
                                   },
                                   colors = SliderDefaults.colors(
@@ -3188,5 +3188,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "ULTIMATE v10.1: JDK 17 build fix, reactive store, video mix & mobile pad banks"
+          git diff --cached --quiet || git commit -m "ULTIMATE v10.1: fix AudioEngine setter clash, reactive store, video mix & mobile pad banks"
           git push || echo "push failed"
