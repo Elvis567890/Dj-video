@@ -16,6 +16,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Set up JDK 17
+        uses: actions/setup-java@v6
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
       - name: Clean stale files
         run: |
           rm -rf app core-audio core-dsp core-stems core-video core-db native
@@ -214,7 +220,7 @@ jobs:
 
           cat > app/src/main/res/drawable/ic_launcher_foreground.xml << 'EOF'
           <?xml version="1.0" encoding="utf-8"?>
-          <vector xmlns:android="http://schemas.android.com/res/android"
+          <vector xmlns:android="http://schemas.android.com/apk/res/android"
               android:width="108dp" android:height="108dp"
               android:viewportWidth="108" android:viewportHeight="108">
               <path android:pathData="M54,54 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"
@@ -2648,7 +2654,6 @@ jobs:
 
                           Spacer(Modifier.height(4.dp))
 
-                          // Master FX & Video Crossfade Strip
                           Row(
                               modifier = Modifier.fillMaxWidth().height(26.dp),
                               verticalAlignment = Alignment.CenterVertically,
@@ -2673,7 +2678,6 @@ jobs:
 
                           Spacer(Modifier.height(4.dp))
 
-                          // Bottom Crossfader & Library Bar
                           Row(
                               modifier = Modifier.fillMaxWidth().height(34.dp),
                               verticalAlignment = Alignment.CenterVertically
@@ -3000,7 +3004,6 @@ jobs:
                       SmallBtn("CUE", accent, false, { engine.setCue(deckIndex, 0) }, Modifier.weight(1f))
                   }
 
-                  // Pad Bank Selector for Mobile Ergonomics
                   Row(
                       modifier = Modifier.fillMaxWidth(),
                       horizontalArrangement = Arrangement.spacedBy(3.dp)
@@ -3162,9 +3165,9 @@ jobs:
           EOF
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v3
+        uses: gradle/actions/setup-gradle@v6
         with:
-          gradle-version: 8.7
+          gradle-version: '8.7'
 
       - name: Generate Gradle wrapper
         run: gradle wrapper --gradle-version 8.7
@@ -3185,5 +3188,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "ULTIMATE v10.1: reactive store, video crossfader & FX, mobile pad banks"
+          git diff --cached --quiet || git commit -m "ULTIMATE v10.1: JDK 17 build fix, reactive store, video mix & mobile pad banks"
           git push || echo "push failed"
