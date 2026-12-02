@@ -1,8 +1,8 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-3    package="com.ultimate.dj"
-4    android:versionCode="101"
-5    android:versionName="10.1.0" >
+3    package="com.ultimate.dj.studio"
+4    android:versionCode="102"
+5    android:versionName="10.2.0" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="24"
@@ -47,12 +47,12 @@
 25
 26    <permission
 26-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
-27        android:name="com.ultimate.dj.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+27        android:name="com.ultimate.dj.studio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 27-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
 28        android:protectionLevel="signature" />
 28-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
 29
-30    <uses-permission android:name="com.ultimate.dj.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+30    <uses-permission android:name="com.ultimate.dj.studio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
 30-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
 30-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
 31
@@ -113,7 +113,7 @@
 61-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
 62            android:name="androidx.startup.InitializationProvider"
 62-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
-63            android:authorities="com.ultimate.dj.androidx-startup"
+63            android:authorities="com.ultimate.dj.studio.androidx-startup"
 63-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
 64            android:exported="false" >
 64-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37

@@ -6,11 +6,11 @@ android {
     namespace = "com.ultimate.dj"
     compileSdk = 34
     defaultConfig {
-        applicationId = "com.ultimate.dj"
+        applicationId = "com.ultimate.dj.studio"
         minSdk = 24
         targetSdk = 34
-        versionCode = 101
-        versionName = "10.1.0"
+        versionCode = 102
+        versionName = "10.2.0"
     }
     buildTypes { release { isMinifyEnabled = false } }
     compileOptions {
