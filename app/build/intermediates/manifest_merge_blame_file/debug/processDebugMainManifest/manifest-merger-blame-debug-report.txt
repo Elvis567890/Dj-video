@@ -1,12 +1,12 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-3    package="com.ultimate.dj.studio"
-4    android:versionCode="102"
-5    android:versionName="10.2.0" >
+3    package="com.serato.mobile"
+4    android:versionCode="4"
+5    android:versionName="1.3.0" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="24"
-9        android:targetSdkVersion="34" />
+9        android:targetSdkVersion="35" />
 10
 11    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
 11-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:4:5-75
@@ -42,136 +42,136 @@
 23-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:12:5-77
 23-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:12:22-74
 24    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-24-->[androidx.media3:media3-common:1.4.1] /home/runner/.gradle/caches/transforms-4/406640f12b02cbf1a2b0cb410da91922/transformed/media3-common-1.4.1/AndroidManifest.xml:22:5-79
-24-->[androidx.media3:media3-common:1.4.1] /home/runner/.gradle/caches/transforms-4/406640f12b02cbf1a2b0cb410da91922/transformed/media3-common-1.4.1/AndroidManifest.xml:22:22-76
+24-->[androidx.media3:media3-common:1.5.1] /home/runner/.gradle/caches/8.9/transforms/c533e040fe5656b40389507aa7c8d555/transformed/media3-common-1.5.1/AndroidManifest.xml:22:5-79
+24-->[androidx.media3:media3-common:1.5.1] /home/runner/.gradle/caches/8.9/transforms/c533e040fe5656b40389507aa7c8d555/transformed/media3-common-1.5.1/AndroidManifest.xml:22:22-76
 25
 26    <permission
-26-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
-27        android:name="com.ultimate.dj.studio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-27-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+26-->[androidx.core:core:1.15.0] /home/runner/.gradle/caches/8.9/transforms/cd46abea9d16e862d0dfae7b2db85bca/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+27        android:name="com.serato.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+27-->[androidx.core:core:1.15.0] /home/runner/.gradle/caches/8.9/transforms/cd46abea9d16e862d0dfae7b2db85bca/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
 28        android:protectionLevel="signature" />
-28-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+28-->[androidx.core:core:1.15.0] /home/runner/.gradle/caches/8.9/transforms/cd46abea9d16e862d0dfae7b2db85bca/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
 29
-30    <uses-permission android:name="com.ultimate.dj.studio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-30-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
-30-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+30    <uses-permission android:name="com.serato.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+30-->[androidx.core:core:1.15.0] /home/runner/.gradle/caches/8.9/transforms/cd46abea9d16e862d0dfae7b2db85bca/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+30-->[androidx.core:core:1.15.0] /home/runner/.gradle/caches/8.9/transforms/cd46abea9d16e862d0dfae7b2db85bca/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
 31
 32    <application
-32-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:13:5-38:19
+32-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:14:5-39:19
 33        android:allowBackup="true"
-33-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:14:9-35
+33-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:15:9-35
 34        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-34-->[androidx.core:core:1.13.1] /home/runner/.gradle/caches/transforms-4/8e0a0bff2d388b6446750efdf4a5758f/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+34-->[androidx.core:core:1.15.0] /home/runner/.gradle/caches/8.9/transforms/cd46abea9d16e862d0dfae7b2db85bca/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
 35        android:debuggable="true"
 36        android:extractNativeLibs="false"
 37        android:hardwareAccelerated="true"
-37-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:20:9-43
+37-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:21:9-43
 38        android:icon="@mipmap/ic_launcher"
-38-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:16:9-43
+38-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:17:9-43
 39        android:label="@string/app_name"
-39-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:15:9-41
+39-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:16:9-41
 40        android:largeHeap="true"
-40-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:18:9-33
+40-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:19:9-33
 41        android:roundIcon="@mipmap/ic_launcher_round"
-41-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:17:9-54
-42        android:theme="@style/Theme.Ultimate"
-42-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:21:9-46
+41-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:18:9-54
+42        android:theme="@style/Theme.SeratoMobile"
+42-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:22:9-50
 43        android:usesCleartextTraffic="true" >
-43-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:19:9-44
+43-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:20:9-44
 44        <activity
-44-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:23:9-32:20
-45            android:name="com.ultimate.dj.MainActivity"
-45-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:24:13-41
+44-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:24:9-33:20
+45            android:name="com.serato.mobile.MainActivity"
+45-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:25:13-41
 46            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
-46-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:27:13-113
+46-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:28:13-113
 47            android:exported="true"
-47-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:25:13-36
-48            android:theme="@style/Theme.Ultimate.Splash" >
-48-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:26:13-57
+47-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:26:13-36
+48            android:theme="@style/Theme.SeratoMobile.Splash" >
+48-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:27:13-61
 49            <intent-filter>
-49-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:28:13-31:29
+49-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:29:13-32:29
 50                <action android:name="android.intent.action.MAIN" />
-50-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:29:17-69
-50-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:29:25-66
+50-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:30:17-69
+50-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:30:25-66
 51
 52                <category android:name="android.intent.category.LAUNCHER" />
-52-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:30:17-77
-52-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:30:27-74
+52-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:31:17-77
+52-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:31:27-74
 53            </intent-filter>
 54        </activity>
 55
 56        <service
-56-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:33:9-37:58
-57            android:name="com.ultimate.dj.video.RecordingService"
-57-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:34:13-51
+56-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:34:9-38:58
+57            android:name="com.serato.mobile.video.RecordingService"
+57-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:35:13-51
 58            android:exported="false"
-58-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:35:13-37
+58-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:36:13-37
 59            android:foregroundServiceType="mediaProjection|microphone" />
-59-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:36:13-71
+59-->/home/runner/work/Dj-video/Dj-video/app/src/main/AndroidManifest.xml:37:13-71
 60
 61        <provider
-61-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+61-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
 62            android:name="androidx.startup.InitializationProvider"
-62-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
-63            android:authorities="com.ultimate.dj.studio.androidx-startup"
-63-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+62-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+63            android:authorities="com.serato.mobile.androidx-startup"
+63-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
 64            android:exported="false" >
-64-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+64-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
 65            <meta-data
-65-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+65-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
 66                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-66-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+66-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
 67                android:value="androidx.startup" />
-67-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/transforms-4/192474c036ec43764acdf6f3e34ae042/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+67-->[androidx.emoji2:emoji2:1.3.0] /home/runner/.gradle/caches/8.9/transforms/e9a4de5f87829d8e56de87ff35dfed60/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
 68            <meta-data
-68-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/runner/.gradle/caches/transforms-4/5b8ea465910fd80be9fa1407ed6ac524/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:29:13-31:52
+68-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/runner/.gradle/caches/8.9/transforms/ef3f1b8cf943e0590111f6b7a018d36f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
 69                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-69-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/runner/.gradle/caches/transforms-4/5b8ea465910fd80be9fa1407ed6ac524/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:30:17-78
+69-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/runner/.gradle/caches/8.9/transforms/ef3f1b8cf943e0590111f6b7a018d36f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
 70                android:value="androidx.startup" />
-70-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/runner/.gradle/caches/transforms-4/5b8ea465910fd80be9fa1407ed6ac524/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:31:17-49
+70-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/runner/.gradle/caches/8.9/transforms/ef3f1b8cf943e0590111f6b7a018d36f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
 71            <meta-data
-71-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
 72                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-72-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
 73                android:value="androidx.startup" />
-73-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
 74        </provider>
 75
 76        <receiver
-76-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
 77            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-77-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
 78            android:directBootAware="false"
-78-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
 79            android:enabled="true"
-79-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
 80            android:exported="true"
-80-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
 81            android:permission="android.permission.DUMP" >
-81-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
 82            <intent-filter>
-82-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
 83                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-83-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
-83-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
 84            </intent-filter>
 85            <intent-filter>
-85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
 86                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-86-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
-86-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
 87            </intent-filter>
 88            <intent-filter>
-88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
 89                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-89-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
-89-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
 90            </intent-filter>
 91            <intent-filter>
-91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
 92                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-92-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
-92-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/transforms-4/4e16cc280eaa0a1f5277c41379c36ea2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/runner/.gradle/caches/8.9/transforms/4d07dd122260385b5a0f7c79a656e780/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
 93            </intent-filter>
 94        </receiver>
 95    </application>

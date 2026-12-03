@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ultimateAmber">#F97316</color>
-    <color name="ultimateBackground">#0A0A0C</color>
-    <color name="ultimateBlue">#3B82F6</color>
-    <color name="ultimateIconBg">#0A0A0C</color>
-    <string name="app_name">ULTIMATE</string>
-    <style name="Theme.Ultimate" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/ultimateBackground</item>
-        <item name="android:statusBarColor">#000000</item>
-        <item name="android:navigationBarColor">#000000</item>
+    <color name="seratoAmber">#FF9100</color>
+    <color name="seratoBg">#07090E</color>
+    <color name="seratoCyan">#00E1FF</color>
+    <string name="app_name">SERATO MOBILE</string>
+    <style name="Theme.SeratoMobile" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/seratoBg</item>
+        <item name="android:statusBarColor">#05070B</item>
+        <item name="android:navigationBarColor">#05070B</item>
         <item name="android:windowLightStatusBar">false</item>
     </style>
-    <style name="Theme.Ultimate.Splash" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">@color/ultimateBackground</item>
+    <style name="Theme.SeratoMobile.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/seratoBg</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
-        <item name="windowSplashScreenAnimationDuration">700</item>
-        <item name="postSplashScreenTheme">@style/Theme.Ultimate</item>
+        <item name="windowSplashScreenAnimationDuration">400</item>
+        <item name="postSplashScreenTheme">@style/Theme.SeratoMobile</item>
     </style>
 </resources>

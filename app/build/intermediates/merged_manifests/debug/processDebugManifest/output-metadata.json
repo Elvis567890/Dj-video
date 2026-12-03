@@ -4,15 +4,15 @@
     "type": "MERGED_MANIFESTS",
     "kind": "Directory"
   },
-  "applicationId": "com.ultimate.dj.studio",
+  "applicationId": "com.serato.mobile",
   "variantName": "debug",
   "elements": [
     {
       "type": "SINGLE",
       "filters": [],
       "attributes": [],
-      "versionCode": 102,
-      "versionName": "10.2.0",
+      "versionCode": 4,
+      "versionName": "1.3.0",
       "outputFile": "AndroidManifest.xml"
     }
   ],

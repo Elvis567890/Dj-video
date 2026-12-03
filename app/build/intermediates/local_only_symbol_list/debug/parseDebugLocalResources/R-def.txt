@@ -1,13 +1,15 @@
 R_DEF: Internal format may change without notice
 local
-color ultimateAmber
-color ultimateBackground
-color ultimateBlue
-color ultimateIconBg
+color seratoAmber
+color seratoBg
+color seratoCyan
 drawable ic_launcher_foreground
-layout player_view
 mipmap ic_launcher
 mipmap ic_launcher_round
+raw sample_acid_bass
+raw sample_hat_groove
+raw sample_kick_125bpm
+raw sample_pad_chord
 string app_name
-style Theme.Ultimate
-style Theme.Ultimate.Splash
+style Theme.SeratoMobile
+style Theme.SeratoMobile.Splash

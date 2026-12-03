@@ -1,18 +1,30 @@
 [
     {
-        "merged": "com.ultimate.dj.app-debug-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "com.ultimate.dj.app-main-55:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "com.serato.mobile.app-debug-54:/raw_sample_pad_chord.wav.flat",
+        "source": "com.serato.mobile.app-main-56:/raw/sample_pad_chord.wav"
     },
     {
-        "merged": "com.ultimate.dj.app-debug-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.ultimate.dj.app-main-55:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "com.serato.mobile.app-debug-54:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.serato.mobile.app-main-56:/drawable/ic_launcher_foreground.xml"
     },
     {
-        "merged": "com.ultimate.dj.app-debug-53:/layout_player_view.xml.flat",
-        "source": "com.ultimate.dj.app-main-55:/layout/player_view.xml"
+        "merged": "com.serato.mobile.app-debug-54:/raw_sample_acid_bass.wav.flat",
+        "source": "com.serato.mobile.app-main-56:/raw/sample_acid_bass.wav"
     },
     {
-        "merged": "com.ultimate.dj.app-debug-53:/drawable_ic_launcher_foreground.xml.flat",
-        "source": "com.ultimate.dj.app-main-55:/drawable/ic_launcher_foreground.xml"
+        "merged": "com.serato.mobile.app-debug-54:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.serato.mobile.app-main-56:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.serato.mobile.app-debug-54:/raw_sample_hat_groove.wav.flat",
+        "source": "com.serato.mobile.app-main-56:/raw/sample_hat_groove.wav"
+    },
+    {
+        "merged": "com.serato.mobile.app-debug-54:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.serato.mobile.app-main-56:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.serato.mobile.app-debug-54:/raw_sample_kick_125bpm.wav.flat",
+        "source": "com.serato.mobile.app-main-56:/raw/sample_kick_125bpm.wav"
     }
 ]

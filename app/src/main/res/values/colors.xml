@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ultimateBackground">#0A0A0C</color>
-    <color name="ultimateIconBg">#0A0A0C</color>
-    <color name="ultimateBlue">#3B82F6</color>
-    <color name="ultimateAmber">#F97316</color>
+    <color name="seratoBg">#07090E</color>
+    <color name="seratoCyan">#00E1FF</color>
+    <color name="seratoAmber">#FF9100</color>
 </resources>
