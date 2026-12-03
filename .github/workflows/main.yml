@@ -1020,7 +1020,7 @@ jobs:
                   } catch (_: Throwable) {}
               }
 
-              fun setChannelVolume(v: Float) {
+              fun updateChannelVolume(v: Float) {
                   channelVolume = v.coerceIn(0f, 1f)
               }
 
@@ -1166,14 +1166,14 @@ jobs:
                   applyVolumes()
               }
 
-              fun setCrossfader(pos: Float) {
+              fun updateCrossfader(pos: Float) {
                   crossfader = pos.coerceIn(0f, 1f)
                   applyVolumes()
               }
 
               fun setChannelFader(deckIndex: Int, level: Float) {
                   val d = decks.getOrNull(deckIndex) ?: return
-                  d.setChannelVolume(level)
+                  d.updateChannelVolume(level)
                   applyVolumes()
               }
 
@@ -1896,7 +1896,7 @@ jobs:
           }
           EOF
 
-      - name: Write UI components, scratch jog, crate, and diagnostics
+      - name: Write UI components, scratch platter, crate, and diagnostics
         run: |
           cat > app/src/main/java/com/serato/mobile/ui/ScratchJogPad.kt << 'EOF'
           package com.serato.mobile.ui
@@ -2776,7 +2776,7 @@ jobs:
                           }
                           Slider(
                               value = engine.crossfader,
-                              onValueChange = { engine.setCrossfader(it) },
+                              onValueChange = { engine.updateCrossfader(it) },
                               colors = SliderDefaults.colors(
                                   thumbColor = Color.White,
                                   activeTrackColor = SeratoTheme.Deck1,
@@ -3141,5 +3141,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "Build SERATO DJ v1.3.0 with video FX, jog scratch pad, beat juggling, samples, and recorder"
+          git diff --cached --quiet || git commit -m "Build SERATO DJ v1.3.1 with video FX, jog scratch pad, beat juggling, samples, and recorder"
           git push || echo "push failed"
